@@ -1,0 +1,18 @@
+# Hegyvidek panzio halozata
+A **panzio** halozatat *Cisco Packet Tracerben* keszitettuk el
+
+## Eszkozok
+- R0: panzio
+- R1: szolgaltato
+- R2: kavezo
+
+[Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)
+
+## Cisco
+
+| Halozat | Cim | Atjaro |
+|---|---|---|
+|Recepcio (VLAN 10)|`192.168.10.0/24`|`192.168.10.1`|
+|Vendeg (VLAN 20)|`192.168.20.0/24`|`192.168.20.1`|
+|Szerver (VLAN 30)|`192.168.30.0/24`|`192.168.30.1`|
+|Kavezo (VLAN 10)|`192.168.40.0/24`|`192.168.40.1`|
