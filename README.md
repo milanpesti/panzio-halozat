@@ -21,4 +21,10 @@ A **panzio** halozatat *Cisco Packet Tracerben* keszitettuk el
 
 ```
 access-list 1 permit 192.168.10.0 0.0.0.255
+ip nat inside sourve list 1 interface g0/2 overload
 ```
+
+## Teendok
+- [X] PAT a belso halozatnak
+- [X] Statikus NAT
+- [ ] Vendeg wifi jelszo csere 
