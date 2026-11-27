@@ -15,4 +15,10 @@ A **panzio** halozatat *Cisco Packet Tracerben* keszitettuk el
 |Recepcio (VLAN 10)|`192.168.10.0/24`|`192.168.10.1`|
 |Vendeg (VLAN 20)|`192.168.20.0/24`|`192.168.20.1`|
 |Szerver (VLAN 30)|`192.168.30.0/24`|`192.168.30.1`|
-|Kavezo |`192.168.40.0/24`|`192.168.40.1`|
+|Kavezo|`192.168.40.0/24`|`192.168.40.1`|
+
+## Nat beallitasok
+
+```
+access-list 1 permit 192.168.10.0 0.0.0.255
+```
